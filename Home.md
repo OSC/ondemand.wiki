@@ -1,1 +1,1 @@
-Experimenting with RFCs (see documents titled 0001-name-of-rfc.md) via inspiration from https://github.com/rust-lang/rfcs
+Experimenting with RFCs (see documents titled 001-name-of-rfc.md) via inspiration from https://github.com/rust-lang/rfcs
