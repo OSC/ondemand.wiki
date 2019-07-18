@@ -12,3 +12,7 @@ There is interest in supporting whitelisting of directories users can access usi
 ## Design
 
 TODO
+
+## Alternative solution
+
+Explore adding support to Passenger for starting GLS processes listening on unix sockets https://github.com/phusion/passenger/issues/2207. This would not address the whitelisting directories. Phusion posted https://blog.phusion.nl/2018/11/06/how-passenger-6-generic-language-support-is-implemented/ that shows how GLS is implemented in an hour code review. So perhaps it would provide a roadmap for adding support for Unix domain sockets.
