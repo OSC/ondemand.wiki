@@ -1,7 +1,7 @@
-==Overview==
+## Overview
  This wiki is to show you how to setup and test Preset Apps in Open OnDemand.
 
-==Setup your dashboard==
+## Setup your dashboard
 * cd into your dev dashboard
 * git checkout backportPresetAppInto2.0
 * rm -Rf public
@@ -9,7 +9,7 @@
 * bin/setup
 * restart your PUN
 
-==Setup the Preset App==
+## Setup the Preset App
 
  In this example, we're just bc_osc_jupyter
 
